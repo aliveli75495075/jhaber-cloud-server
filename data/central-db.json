@@ -24,7 +24,36 @@
   },
   "sportsData": {
     "matches": [
-      "FENERBAHÇE 6 - 0 6alatasaray"
+      {
+        "id": "m1",
+        "league": "Trendyol Süper Lig",
+        "home": "Fenerbahçe",
+        "away": "Galatasaray",
+        "score": "2 - 1",
+        "time": "MS",
+        "date": "Dün",
+        "links": [
+          {
+            "title": "📺 FB - GS Maç Özeti İzle",
+            "url": "https://beinsports.com.tr"
+          }
+        ]
+      },
+      {
+        "id": "m2",
+        "league": "Trendyol Süper Lig",
+        "home": "Beşiktaş",
+        "away": "Trabzonspor",
+        "score": "1 - 1",
+        "time": "MS",
+        "date": "Dün",
+        "links": [
+          {
+            "title": "📺 BJK - TS Maç Özeti İzle",
+            "url": "https://beinsports.com.tr"
+          }
+        ]
+      }
     ],
     "standings": [
       {
@@ -52,7 +81,7 @@
         "pts": 21
       }
     ],
-    "updatedAt": 1795193973558
+    "updatedAt": 1795074025094
   },
   "navConfig": {
     "sidebarItems": [
@@ -626,16 +655,16 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1795194027269,
-      "lastIp": "212.174.189.136",
-      "lastPort": 52292,
+      "lastSeenAt": 1796120944487,
+      "lastIp": "194.110.115.23",
+      "lastPort": 56474,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 2868,
-      "trafficBytes": 6931903,
-      "currentView": "sports",
-      "currentViewLabel": "⚽ Spor & Canlı Skor / Fikstür",
-      "currentSubMode": "",
+      "trafficRequests": 2869,
+      "trafficBytes": 6934651,
+      "currentView": "news",
+      "currentViewLabel": "Haberler",
+      "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
         "starred": [
           "kadın platformu",
@@ -723,6 +752,10 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796120944498,
+          "text": "Sekme değiştirdi: Haberler"
+        },
         {
           "time": 1795193979813,
           "text": "Sekme değiştirdi: ⚽ Spor & Canlı Skor / Fikstür"
@@ -818,10 +851,6 @@
         {
           "time": 1795157360942,
           "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795157276761,
-          "text": "Sekme değiştirdi: Haberler"
         }
       ],
       "securityFlags": [],
@@ -830,26 +859,26 @@
         "lockedHostname": "prodesk"
       },
       "forceLogoutAt": 0,
-      "geoCity": "Ankara",
-      "geoRegion": "Ankara",
-      "geoCountry": "Türkiye",
-      "geoIsp": "Turk Telekomunikasyon Anonim Sirketi",
-      "geoLat": 39.9207,
-      "geoLon": 32.854,
-      "geoIpResolved": "212.174.189.136",
+      "geoCity": "Flanders",
+      "geoRegion": "Flanders",
+      "geoCountry": "Belgium",
+      "geoIsp": "M247 Europe SRL",
+      "geoLat": 50.8795,
+      "geoLon": 4.48262,
+      "geoIpResolved": "194.110.115.23",
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
-      "appBuildTime": 1795193455440,
-      "appVersion": "4.4.0",
-      "geoDistrict": "Ankara",
-      "geoSubCity": "Ankara",
-      "geoCountryCode": "TR",
-      "geoZip": "06420",
+      "appBuildTime": 1796054164408,
+      "appVersion": "4.5.6",
+      "geoDistrict": "Zaventem",
+      "geoSubCity": "Zaventem",
+      "geoCountryCode": "BE",
+      "geoZip": "1930",
       "geoMobile": false,
-      "geoProxy": false,
+      "geoProxy": true,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1795193668590
+      "geoResolvedAt": 1796120944534
     },
     {
       "id": "guest",
@@ -1158,54 +1187,6 @@
   ],
   "tickets": [],
   "trafficLogs": [
-    {
-      "id": "log_1795249671797_rbry",
-      "time": 1795249671797,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:39936",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1795193872088_rhdf",
-      "time": 1795193872088,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:45302",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1795193868045_olts",
-      "time": 1795193868045,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:38126",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1795193847605_ak11",
-      "time": 1795193847605,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:46198",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1795193823030_a22y",
-      "time": 1795193823030,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:48540",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1795193691271_tf3g",
-      "time": 1795193691271,
-      "type": "login",
-      "username": "ismet",
-      "ipPort": "212.174.189.136:34278",
-      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
-    },
     {
       "id": "log_1795157521881_lfld",
       "time": 1795157521881,
