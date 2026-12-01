@@ -655,16 +655,16 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796120944487,
-      "lastIp": "194.110.115.23",
-      "lastPort": 56474,
+      "lastSeenAt": 1796125372769,
+      "lastIp": "212.174.189.136",
+      "lastPort": 60406,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 2869,
-      "trafficBytes": 6934651,
-      "currentView": "news",
-      "currentViewLabel": "Haberler",
-      "currentSubMode": "Canlı Izgara Görünümü",
+      "trafficRequests": 2880,
+      "trafficBytes": 6962883,
+      "currentView": "x",
+      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
+      "currentSubMode": "X TweetDeck Sütunları",
       "keywords": {
         "starred": [
           "kadın platformu",
@@ -753,6 +753,22 @@
       },
       "recentActions": [
         {
+          "time": 1796125372770,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796123211005,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796123205384,
+          "text": "Uygulamaya giriş yaptı (194.110.115.23:53468)"
+        },
+        {
+          "time": 1796123205268,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
           "time": 1796120944498,
           "text": "Sekme değiştirdi: Haberler"
         },
@@ -835,22 +851,6 @@
         {
           "time": 1795157696837,
           "text": "Sekme değiştirdi: ⏳ Yakında Geliyor, Bekle!"
-        },
-        {
-          "time": 1795157563703,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795157563268,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795157362551,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795157360942,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
         }
       ],
       "securityFlags": [],
@@ -859,26 +859,26 @@
         "lockedHostname": "prodesk"
       },
       "forceLogoutAt": 0,
-      "geoCity": "Flanders",
-      "geoRegion": "Flanders",
-      "geoCountry": "Belgium",
-      "geoIsp": "M247 Europe SRL",
-      "geoLat": 50.8795,
-      "geoLon": 4.48262,
-      "geoIpResolved": "194.110.115.23",
+      "geoCity": "Ankara",
+      "geoRegion": "Ankara",
+      "geoCountry": "Türkiye",
+      "geoIsp": "Turk Telekomunikasyon Anonim Sirketi",
+      "geoLat": 39.9207,
+      "geoLon": 32.854,
+      "geoIpResolved": "212.174.189.136",
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
-      "appBuildTime": 1796054164408,
-      "appVersion": "4.5.6",
-      "geoDistrict": "Zaventem",
-      "geoSubCity": "Zaventem",
-      "geoCountryCode": "BE",
-      "geoZip": "1930",
+      "appBuildTime": 1796121645861,
+      "appVersion": "4.7.0",
+      "geoDistrict": "Ankara",
+      "geoSubCity": "Ankara",
+      "geoCountryCode": "TR",
+      "geoZip": "06420",
       "geoMobile": false,
-      "geoProxy": true,
+      "geoProxy": false,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1796120944534
+      "geoResolvedAt": 1796125372803
     },
     {
       "id": "guest",
@@ -1187,6 +1187,14 @@
   ],
   "tickets": [],
   "trafficLogs": [
+    {
+      "id": "log_1796123205385_ftqg",
+      "time": 1796123205385,
+      "type": "login",
+      "username": "ismet",
+      "ipPort": "194.110.115.23:53468",
+      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
+    },
     {
       "id": "log_1795157521881_lfld",
       "time": 1795157521881,
