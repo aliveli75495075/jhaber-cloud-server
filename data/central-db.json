@@ -426,18 +426,22 @@
       "registeredAt": 1795157511810,
       "approvedAt": 1795157521881,
       "expiresAt": 1797749521881,
-      "lastSeenAt": 1795263961360,
-      "lastIp": "185.209.196.169",
-      "lastPort": 36408,
+      "lastSeenAt": 1796299117209,
+      "lastIp": "212.174.189.136",
+      "lastPort": 40778,
       "hostname": "DESKTOP-RJQ62DT",
-      "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 9046,
-      "trafficBytes": 9327641,
-      "currentView": "news",
-      "currentViewLabel": "Haberler",
-      "currentSubMode": "Canlı Izgara Görünümü",
+      "osInfo": "win32 10.0.26300 (x64)",
+      "trafficRequests": 9047,
+      "trafficBytes": 9328344,
+      "currentView": "x",
+      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
+      "currentSubMode": "X TweetDeck Sütunları",
       "keywords": {
-        "starred": [],
+        "starred": [
+          "cumhurbaşkanı",
+          "ankara polis",
+          "ankara"
+        ],
         "general": [],
         "xSingle": [],
         "columns": [
@@ -445,12 +449,20 @@
           "İlişkili: son dakika: son dakika",
           "İstihbarata çalışanlar: İstihbarata çalışanlar",
           "X: son dakika: son dakika",
-          "İlişkili: son dakika: son dakika"
+          "İlişkili: son dakika: son dakika",
+          "X: ANKARA: ANKARA",
+          "X: AKPARTİ: AKPARTİ",
+          "X: CHP: CHP",
+          "X: YENİ PARTİ: YENİ PARTİ"
         ],
         "combos": [],
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796299117211,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
         {
           "time": 1795249675226,
           "text": "Sekme değiştirdi: Haberler"
@@ -546,10 +558,6 @@
         {
           "time": 1795191132252,
           "text": "Sekme değiştirdi: Kelime Yoğunluk Grafiği"
-        },
-        {
-          "time": 1795191120983,
-          "text": "Sekme değiştirdi: 📑 Haber Takip Excel'i — Paylaştığınız Haberleri İşleyin"
         }
       ],
       "securityFlags": [],
@@ -655,18 +663,19 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796125372769,
+      "lastSeenAt": 1796295484238,
       "lastIp": "212.174.189.136",
-      "lastPort": 60406,
+      "lastPort": 53726,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 2880,
-      "trafficBytes": 6962883,
-      "currentView": "x",
-      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
-      "currentSubMode": "X TweetDeck Sütunları",
+      "trafficRequests": 3651,
+      "trafficBytes": 9089373,
+      "currentView": "news",
+      "currentViewLabel": "Haberler",
+      "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
         "starred": [
+          "ankara",
           "kadın platformu",
           "suç örgütü",
           "operasyon",
@@ -753,104 +762,104 @@
       },
       "recentActions": [
         {
-          "time": 1796125372770,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796123211005,
+          "time": 1796294884330,
           "text": "Sekme değiştirdi: Haberler"
         },
         {
-          "time": 1796123205384,
-          "text": "Uygulamaya giriş yaptı (194.110.115.23:53468)"
-        },
-        {
-          "time": 1796123205268,
-          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
-        },
-        {
-          "time": 1796120944498,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795193979813,
-          "text": "Sekme değiştirdi: ⚽ Spor & Canlı Skor / Fikstür"
-        },
-        {
-          "time": 1795193979355,
-          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
-        },
-        {
-          "time": 1795193696249,
-          "text": "Sekme değiştirdi: ⚽ Spor & Canlı Skor / Fikstür"
-        },
-        {
-          "time": 1795193694902,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795193691278,
-          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
-        },
-        {
-          "time": 1795193691271,
-          "text": "Uygulamaya giriş yaptı (212.174.189.136:34278)"
-        },
-        {
-          "time": 1795192844693,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795192830722,
-          "text": "Sekme değiştirdi: Kaynaklar & Sağlık Durumu"
-        },
-        {
-          "time": 1795192240905,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795190228095,
+          "time": 1796293152779,
           "text": "Sekme değiştirdi: 📑 Haber Takip Excel'i — Paylaştığınız Haberleri İşleyin"
         },
         {
-          "time": 1795157762931,
+          "time": 1796293151545,
+          "text": "Sekme değiştirdi: Görsel & Birleşik Arama"
+        },
+        {
+          "time": 1796291289134,
           "text": "Sekme değiştirdi: Haberler"
         },
         {
-          "time": 1795157742828,
-          "text": "Sekme değiştirdi: ⏳ Yakında Geliyor, Bekle!"
+          "time": 1796288254403,
+          "text": "Sekme değiştirdi: J HABER"
         },
         {
-          "time": 1795157742165,
-          "text": "Sekme değiştirdi: 📢 Yönetici Duyuruları, Özel Yazılar & Bilgilendirmeler"
+          "time": 1796288238989,
+          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
         },
         {
-          "time": 1795157738957,
-          "text": "Sekme değiştirdi: ⏳ Yakında Geliyor, Bekle!"
-        },
-        {
-          "time": 1795157738097,
-          "text": "Sekme değiştirdi: 💬 Yöneticiyle İletişime Geç — Şikayet, Talep & Destek Merkezi"
-        },
-        {
-          "time": 1795157737153,
-          "text": "Sekme değiştirdi: ⏳ Yakında Geliyor, Bekle!"
-        },
-        {
-          "time": 1795157704641,
+          "time": 1796288233213,
           "text": "Sekme değiştirdi: Haberler"
         },
         {
-          "time": 1795157704275,
+          "time": 1796288221139,
+          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
+        },
+        {
+          "time": 1796288215574,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796287841593,
           "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
         },
         {
-          "time": 1795157703788,
+          "time": 1796287764373,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796287597792,
           "text": "Sekme değiştirdi: Haberler"
         },
         {
-          "time": 1795157696837,
-          "text": "Sekme değiştirdi: ⏳ Yakında Geliyor, Bekle!"
+          "time": 1796287594815,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796287594254,
+          "text": "Uygulamaya giriş yaptı (212.174.189.136:58662)"
+        },
+        {
+          "time": 1796287546660,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796286187649,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796285903776,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796285741507,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796285737763,
+          "text": "Sekme değiştirdi:  Spor & Canlı Skor / Fikstür"
+        },
+        {
+          "time": 1796284087962,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796283811755,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796211613884,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796199721107,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796195762137,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796195245604,
+          "text": "Sekme değiştirdi: Haberler"
         }
       ],
       "securityFlags": [],
@@ -869,8 +878,8 @@
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
-      "appBuildTime": 1796121645861,
-      "appVersion": "4.7.0",
+      "appBuildTime": 1796287445321,
+      "appVersion": "4.9.16",
       "geoDistrict": "Ankara",
       "geoSubCity": "Ankara",
       "geoCountryCode": "TR",
@@ -1187,6 +1196,14 @@
   ],
   "tickets": [],
   "trafficLogs": [
+    {
+      "id": "log_1796287594255_4oiu",
+      "time": 1796287594255,
+      "type": "login",
+      "username": "ismet",
+      "ipPort": "212.174.189.136:58662",
+      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
+    },
     {
       "id": "log_1796123205385_ftqg",
       "time": 1796123205385,
