@@ -426,16 +426,16 @@
       "registeredAt": 1795157511810,
       "approvedAt": 1795157521881,
       "expiresAt": 1797749521881,
-      "lastSeenAt": 1796300435757,
+      "lastSeenAt": 1796300560275,
       "lastIp": "212.174.189.136",
-      "lastPort": 45490,
+      "lastPort": 35412,
       "hostname": "DESKTOP-RJQ62DT",
       "osInfo": "win32 10.0.26300 (x64)",
-      "trafficRequests": 9059,
-      "trafficBytes": 9336780,
-      "currentView": "x",
-      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
-      "currentSubMode": "X TweetDeck Sütunları",
+      "trafficRequests": 9061,
+      "trafficBytes": 9338597,
+      "currentView": "login_wait",
+      "currentViewLabel": "⏳ Onay / Süre Bekleme Ekranı",
+      "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
         "starred": [
           "cumhurbaşkanı",
@@ -459,6 +459,14 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796300560276,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796300559967,
+          "text": "Uygulamaya giriş yaptı (212.174.189.136:35402)"
+        },
         {
           "time": 1796299117211,
           "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
@@ -550,14 +558,6 @@
         {
           "time": 1795191138560,
           "text": "Sekme değiştirdi: ⚽ Spor & Canlı Skor / Fikstür"
-        },
-        {
-          "time": 1795191134413,
-          "text": "Sekme değiştirdi: Görsel & Birleşik Arama"
-        },
-        {
-          "time": 1795191132252,
-          "text": "Sekme değiştirdi: Kelime Yoğunluk Grafiği"
         }
       ],
       "securityFlags": [],
@@ -566,24 +566,24 @@
         "lockedHostname": "DESKTOP-RJQ62DT"
       },
       "forceLogoutAt": 0,
-      "geoCity": "Hesse",
-      "geoRegion": "Hesse",
-      "geoCountry": "Germany",
-      "geoIsp": "31173 Services AB",
-      "geoLat": 50.1049,
-      "geoLon": 8.6295,
-      "geoIpResolved": "185.209.196.169",
+      "geoCity": "Ankara",
+      "geoRegion": "Ankara",
+      "geoCountry": "Türkiye",
+      "geoIsp": "Turk Telekomunikasyon Anonim Sirketi",
+      "geoLat": 39.9207,
+      "geoLon": 32.854,
+      "geoIpResolved": "212.174.189.136",
       "isOnline": true,
-      "appBuildTime": 1795193455440,
-      "appVersion": "4.4.0",
-      "geoDistrict": "Frankfurt am Main",
-      "geoSubCity": "Frankfurt am Main",
-      "geoCountryCode": "DE",
-      "geoZip": "60326",
+      "appBuildTime": 1796287034555,
+      "appVersion": "4.9.15",
+      "geoDistrict": "Ankara",
+      "geoSubCity": "Ankara",
+      "geoCountryCode": "TR",
+      "geoZip": "06420",
       "geoMobile": false,
-      "geoProxy": true,
+      "geoProxy": false,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1795263961397
+      "geoResolvedAt": 1796300559969
     },
     {
       "id": "usr_1795089252461_f11x",
@@ -1196,6 +1196,14 @@
   ],
   "tickets": [],
   "trafficLogs": [
+    {
+      "id": "log_1796300559967_9phx",
+      "time": 1796300559967,
+      "type": "login",
+      "username": "irem",
+      "ipPort": "212.174.189.136:35402",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
     {
       "id": "log_1796287594255_4oiu",
       "time": 1796287594255,
