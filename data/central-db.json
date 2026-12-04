@@ -663,16 +663,16 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796416617556,
+      "lastSeenAt": 1796416625144,
       "lastIp": "212.174.189.136",
-      "lastPort": 58388,
+      "lastPort": 60776,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 3758,
-      "trafficBytes": 9384379,
-      "currentView": "canligundem",
-      "currentViewLabel": "J HABER",
-      "currentSubMode": "",
+      "trafficRequests": 3760,
+      "trafficBytes": 9387765,
+      "currentView": "login_wait",
+      "currentViewLabel": "⏳ Onay / Süre Bekleme Ekranı",
+      "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
         "starred": [
           "ankara",
@@ -760,6 +760,14 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796416625145,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796416623840,
+          "text": "Uygulamaya giriş yaptı (212.174.189.136:58724)"
+        },
         {
           "time": 1796416616163,
           "text": "Sekme değiştirdi: J HABER"
@@ -851,14 +859,6 @@
         {
           "time": 1796285903776,
           "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796285741507,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796285737763,
-          "text": "Sekme değiştirdi:  Spor & Canlı Skor / Fikstür"
         }
       ],
       "securityFlags": [],
@@ -867,26 +867,26 @@
         "lockedHostname": "prodesk"
       },
       "forceLogoutAt": 0,
-      "geoCity": "Leinster",
-      "geoRegion": "Leinster",
-      "geoCountry": "Ireland",
-      "geoIsp": "M247 Europe SRL",
-      "geoLat": 53.331,
-      "geoLon": -6.36252,
-      "geoIpResolved": "130.195.213.158",
+      "geoCity": "Ankara",
+      "geoRegion": "Ankara",
+      "geoCountry": "Türkiye",
+      "geoIsp": "Turk Telekomunikasyon Anonim Sirketi",
+      "geoLat": 39.9207,
+      "geoLon": 32.854,
+      "geoIpResolved": "212.174.189.136",
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
       "appBuildTime": 1796415045539,
       "appVersion": "4.9.40",
-      "geoDistrict": "Cherry Orchard",
-      "geoSubCity": "Dublin",
-      "geoCountryCode": "IE",
-      "geoZip": "D12",
+      "geoDistrict": "Ankara",
+      "geoSubCity": "Ankara",
+      "geoCountryCode": "TR",
+      "geoZip": "06420",
       "geoMobile": false,
-      "geoProxy": true,
+      "geoProxy": false,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1796404573103
+      "geoResolvedAt": 1796416623862
     },
     {
       "id": "guest",
@@ -1237,6 +1237,14 @@
   ],
   "tickets": [],
   "trafficLogs": [
+    {
+      "id": "log_1796416623858_1dsm",
+      "time": 1796416623859,
+      "type": "login",
+      "username": "ismet",
+      "ipPort": "212.174.189.136:58724",
+      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
+    },
     {
       "id": "log_1796303881367_bv3z",
       "time": 1796303881367,
