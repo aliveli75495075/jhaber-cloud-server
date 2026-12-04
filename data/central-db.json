@@ -426,15 +426,15 @@
       "registeredAt": 1795157511810,
       "approvedAt": 1795157521881,
       "expiresAt": 1797749521881,
-      "lastSeenAt": 1796300560275,
+      "lastSeenAt": 1796303893085,
       "lastIp": "212.174.189.136",
-      "lastPort": 35412,
+      "lastPort": 38444,
       "hostname": "DESKTOP-RJQ62DT",
       "osInfo": "win32 10.0.26300 (x64)",
-      "trafficRequests": 9061,
-      "trafficBytes": 9338597,
-      "currentView": "login_wait",
-      "currentViewLabel": "⏳ Onay / Süre Bekleme Ekranı",
+      "trafficRequests": 9627,
+      "trafficBytes": 10017769,
+      "currentView": "news",
+      "currentViewLabel": "Haberler",
       "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
         "starred": [
@@ -459,6 +459,54 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796303887099,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796303883830,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796303881367,
+          "text": "Uygulamaya giriş yaptı (212.174.189.136:55072)"
+        },
+        {
+          "time": 1796303871142,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796303860574,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796303857525,
+          "text": "Uygulamaya giriş yaptı (212.174.189.136:54080)"
+        },
+        {
+          "time": 1796301832281,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796301307545,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796301298529,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796301151117,
+          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
+        },
+        {
+          "time": 1796301098872,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796300565601,
+          "text": "Sekme değiştirdi: Haberler"
+        },
         {
           "time": 1796300560276,
           "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
@@ -510,54 +558,6 @@
         {
           "time": 1795193847605,
           "text": "Uygulamaya giriş yaptı (212.174.189.136:46198)"
-        },
-        {
-          "time": 1795193824989,
-          "text": "Sekme değiştirdi: ⚽ Spor & Canlı Skor / Fikstür"
-        },
-        {
-          "time": 1795193823030,
-          "text": "Uygulamaya giriş yaptı (212.174.189.136:48540)"
-        },
-        {
-          "time": 1795193823027,
-          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
-        },
-        {
-          "time": 1795191271667,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795191271368,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795191230509,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795191209652,
-          "text": "Sekme değiştirdi: 📑 Haber Takip Excel'i — Paylaştığınız Haberleri İşleyin"
-        },
-        {
-          "time": 1795191206189,
-          "text": "Sekme değiştirdi: Görsel & Birleşik Arama"
-        },
-        {
-          "time": 1795191150426,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795191149059,
-          "text": "Sekme değiştirdi: Son 1 Ayın X Trend & Gündem Arşivi"
-        },
-        {
-          "time": 1795191139324,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1795191138560,
-          "text": "Sekme değiştirdi: ⚽ Spor & Canlı Skor / Fikstür"
         }
       ],
       "securityFlags": [],
@@ -574,8 +574,8 @@
       "geoLon": 32.854,
       "geoIpResolved": "212.174.189.136",
       "isOnline": true,
-      "appBuildTime": 1796287034555,
-      "appVersion": "4.9.15",
+      "appBuildTime": 1796300269130,
+      "appVersion": "4.9.17",
       "geoDistrict": "Ankara",
       "geoSubCity": "Ankara",
       "geoCountryCode": "TR",
@@ -663,16 +663,16 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796300006892,
-      "lastIp": "212.174.189.136",
-      "lastPort": 59840,
+      "lastSeenAt": 1796404573009,
+      "lastIp": "130.195.213.158",
+      "lastPort": 41696,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 3682,
-      "trafficBytes": 9174900,
-      "currentView": "news",
-      "currentViewLabel": "Haberler",
-      "currentSubMode": "Canlı Izgara Görünümü",
+      "trafficRequests": 3754,
+      "trafficBytes": 9373526,
+      "currentView": "x",
+      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
+      "currentSubMode": "X TweetDeck Sütunları",
       "keywords": {
         "starred": [
           "ankara",
@@ -728,6 +728,7 @@
           "Kelime: OKUL SALDIRI: OKUL SALDIRI",
           "Kelime: ANKARA EYLEM: ANKARA EYLEM",
           "Kelime: ANKARA GÜNDEM: ANKARA GÜNDEM",
+          "X: ankara il başkanlıkları: ankara il başkanlıkları",
           "Kelime: AK PARTİ: AK PARTİ",
           "Kelime: YENİ PARTİ: YENİ PARTİ",
           "Kelime: CHP: CHP",
@@ -738,13 +739,11 @@
           "X: EMEP: EMEP",
           "Kelime: ZAFER PARTİSİ: ZAFER PARTİSİ",
           "Kelime: YENİDEN REFAH PARTİSİ: YENİDEN REFAH PARTİSİ",
-          "X: basın açıklaması: basın açıklaması",
-          "X: programımızı açıklıyoruz: programımızı açıklıyoruz",
           "X: kadın kolları: kadın kolları",
-          "X: eylem: eylem",
-          "X: kadın hakları: kadın hakları",
+          "İlişkili: eylem: eylem",
           "X: yürüyüş: yürüyüş",
-          "X: toplanma: toplanma",
+          "X: basın açıklaması: basın açıklaması",
+          "X: basın: basın",
           "🌟 cumhurbaşkanı (Haber + X): cumhurbaşkanı",
           "🌟 operasyon (Haber + X): operasyon",
           "🌟 suç örgütü (Haber + X): suç örgütü",
@@ -761,6 +760,22 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796404573045,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796367396720,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796305712021,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796305711414,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
         {
           "time": 1796294884330,
           "text": "Sekme değiştirdi: Haberler"
@@ -844,22 +859,6 @@
         {
           "time": 1796283811755,
           "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796211613884,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796199721107,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796195762137,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796195245604,
-          "text": "Sekme değiştirdi: Haberler"
         }
       ],
       "securityFlags": [],
@@ -868,26 +867,26 @@
         "lockedHostname": "prodesk"
       },
       "forceLogoutAt": 0,
-      "geoCity": "Ankara",
-      "geoRegion": "Ankara",
-      "geoCountry": "Türkiye",
-      "geoIsp": "Turk Telekomunikasyon Anonim Sirketi",
-      "geoLat": 39.9207,
-      "geoLon": 32.854,
-      "geoIpResolved": "212.174.189.136",
+      "geoCity": "Leinster",
+      "geoRegion": "Leinster",
+      "geoCountry": "Ireland",
+      "geoIsp": "M247 Europe SRL",
+      "geoLat": 53.331,
+      "geoLon": -6.36252,
+      "geoIpResolved": "130.195.213.158",
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
-      "appBuildTime": 1796287445321,
-      "appVersion": "4.9.16",
-      "geoDistrict": "Ankara",
-      "geoSubCity": "Ankara",
-      "geoCountryCode": "TR",
-      "geoZip": "06420",
+      "appBuildTime": 1796403734384,
+      "appVersion": "4.9.29",
+      "geoDistrict": "Cherry Orchard",
+      "geoSubCity": "Dublin",
+      "geoCountryCode": "IE",
+      "geoZip": "D12",
       "geoMobile": false,
-      "geoProxy": false,
+      "geoProxy": true,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1796125372803
+      "geoResolvedAt": 1796404573103
     },
     {
       "id": "guest",
@@ -982,18 +981,20 @@
       "registeredAt": 1795190230090,
       "approvedAt": 1795171648039,
       "expiresAt": 1797763648039,
-      "lastSeenAt": 1795263961370,
-      "lastIp": "62.101.165.184",
-      "lastPort": 36418,
+      "lastSeenAt": 1796303141868,
+      "lastIp": "45.142.26.233",
+      "lastPort": 55702,
       "hostname": "PCC",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 21050,
-      "trafficBytes": 21954785,
+      "trafficRequests": 21483,
+      "trafficBytes": 22427476,
       "currentView": "news",
       "currentViewLabel": "Haberler",
       "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
-        "starred": [],
+        "starred": [
+          "polis"
+        ],
         "general": [],
         "xSingle": [],
         "columns": [
@@ -1007,6 +1008,70 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796300731632,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796300724600,
+          "text": "Uygulamaya giriş yaptı (45.142.26.233:39832)"
+        },
+        {
+          "time": 1796300724085,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796300705529,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796300700025,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796300699759,
+          "text": "Uygulamaya giriş yaptı (45.142.26.233:34506)"
+        },
+        {
+          "time": 1796300694629,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796300693500,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796300688282,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796300687785,
+          "text": "Uygulamaya giriş yaptı (45.142.26.233:42878)"
+        },
+        {
+          "time": 1796300633587,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796300628951,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796300628003,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796300623723,
+          "text": "Uygulamaya giriş yaptı (45.142.26.233:57366)"
+        },
+        {
+          "time": 1796300618747,
+          "text": "Uygulamaya giriş yaptı (45.142.26.233:57312)"
+        },
+        {
+          "time": 1796300618519,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
         {
           "time": 1795207810319,
           "text": "Sekme değiştirdi: Haberler"
@@ -1042,30 +1107,6 @@
         {
           "time": 1795190793142,
           "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795190785115,
-          "text": "Sekme değiştirdi: 📑 Haber Takip Excel'i — Paylaştığınız Haberleri İşleyin"
-        },
-        {
-          "time": 1795190783568,
-          "text": "Sekme değiştirdi: Görsel & Birleşik Arama"
-        },
-        {
-          "time": 1795190782838,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1795190779216,
-          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
-        },
-        {
-          "time": 1795190779151,
-          "text": "Uygulamaya giriş yaptı (62.101.165.184:51244)"
-        },
-        {
-          "time": 1795190230090,
-          "text": "Aktif oturum bulut tarafından otomatik korundu (62.101.165.184:33828)"
         }
       ],
       "securityFlags": [],
@@ -1077,20 +1118,20 @@
       "geoCity": "Tirana",
       "geoRegion": "Tirana",
       "geoCountry": "Albania",
-      "geoIsp": "iRegister.al DataCenter",
+      "geoIsp": "Keminet SHPK",
       "geoLat": 41.3253,
       "geoLon": 19.8184,
-      "geoIpResolved": "62.101.165.184",
-      "appBuildTime": 1795188440648,
-      "appVersion": "4.3.0",
+      "geoIpResolved": "45.142.26.233",
+      "appBuildTime": 1796300269130,
+      "appVersion": "4.9.17",
       "geoDistrict": "Tirana",
       "geoSubCity": "Tirana",
       "geoCountryCode": "AL",
       "geoZip": "1001",
       "geoMobile": false,
-      "geoProxy": false,
+      "geoProxy": true,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1795193670194
+      "geoResolvedAt": 1796300618550
     },
     {
       "id": "usr_1795164287381_qjp2",
@@ -1196,6 +1237,62 @@
   ],
   "tickets": [],
   "trafficLogs": [
+    {
+      "id": "log_1796303881367_bv3z",
+      "time": 1796303881367,
+      "type": "login",
+      "username": "irem",
+      "ipPort": "212.174.189.136:55072",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
+    {
+      "id": "log_1796303857525_p2f3",
+      "time": 1796303857530,
+      "type": "login",
+      "username": "irem",
+      "ipPort": "212.174.189.136:54080",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
+    {
+      "id": "log_1796300724600_f60m",
+      "time": 1796300724600,
+      "type": "login",
+      "username": "dilara",
+      "ipPort": "45.142.26.233:39832",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
+    {
+      "id": "log_1796300699759_yk1z",
+      "time": 1796300699759,
+      "type": "login",
+      "username": "dilara",
+      "ipPort": "45.142.26.233:34506",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
+    {
+      "id": "log_1796300687785_jv4y",
+      "time": 1796300687785,
+      "type": "login",
+      "username": "dilara",
+      "ipPort": "45.142.26.233:42878",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
+    {
+      "id": "log_1796300623723_a50e",
+      "time": 1796300623723,
+      "type": "login",
+      "username": "dilara",
+      "ipPort": "45.142.26.233:57366",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
+    {
+      "id": "log_1796300618747_394h",
+      "time": 1796300618747,
+      "type": "login",
+      "username": "dilara",
+      "ipPort": "45.142.26.233:57312",
+      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
+    },
     {
       "id": "log_1796300559967_9phx",
       "time": 1796300559967,
