@@ -663,16 +663,16 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796404573009,
-      "lastIp": "130.195.213.158",
-      "lastPort": 41696,
+      "lastSeenAt": 1796416617556,
+      "lastIp": "212.174.189.136",
+      "lastPort": 58388,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 3754,
-      "trafficBytes": 9373526,
-      "currentView": "x",
-      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
-      "currentSubMode": "X TweetDeck Sütunları",
+      "trafficRequests": 3758,
+      "trafficBytes": 9384379,
+      "currentView": "canligundem",
+      "currentViewLabel": "J HABER",
+      "currentSubMode": "",
       "keywords": {
         "starred": [
           "ankara",
@@ -739,11 +739,11 @@
           "X: EMEP: EMEP",
           "Kelime: ZAFER PARTİSİ: ZAFER PARTİSİ",
           "Kelime: YENİDEN REFAH PARTİSİ: YENİDEN REFAH PARTİSİ",
-          "X: kadın kolları: kadın kolları",
-          "İlişkili: eylem: eylem",
+          "X: eylem: eylem",
           "X: yürüyüş: yürüyüş",
           "X: basın açıklaması: basın açıklaması",
           "X: basın: basın",
+          "X: kadın kolları: kadın kolları",
           "🌟 cumhurbaşkanı (Haber + X): cumhurbaşkanı",
           "🌟 operasyon (Haber + X): operasyon",
           "🌟 suç örgütü (Haber + X): suç örgütü",
@@ -760,6 +760,14 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1796416616163,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1796404583471,
+          "text": "Sekme değiştirdi: J HABER"
+        },
         {
           "time": 1796404573045,
           "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
@@ -851,14 +859,6 @@
         {
           "time": 1796285737763,
           "text": "Sekme değiştirdi:  Spor & Canlı Skor / Fikstür"
-        },
-        {
-          "time": 1796284087962,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796283811755,
-          "text": "Sekme değiştirdi: Haberler"
         }
       ],
       "securityFlags": [],
@@ -877,8 +877,8 @@
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
-      "appBuildTime": 1796403734384,
-      "appVersion": "4.9.29",
+      "appBuildTime": 1796415045539,
+      "appVersion": "4.9.40",
       "geoDistrict": "Cherry Orchard",
       "geoSubCity": "Dublin",
       "geoCountryCode": "IE",
