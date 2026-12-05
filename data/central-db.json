@@ -663,13 +663,13 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796416625144,
+      "lastSeenAt": 1796500606157,
       "lastIp": "212.174.189.136",
-      "lastPort": 60776,
+      "lastPort": 50906,
       "hostname": "prodesk",
-      "osInfo": "win32 10.0.26200 (x64)",
-      "trafficRequests": 3760,
-      "trafficBytes": 9387765,
+      "osInfo": "win32 10.0.26300 (x64)",
+      "trafficRequests": 16595,
+      "trafficBytes": 44310283,
       "currentView": "login_wait",
       "currentViewLabel": "⏳ Onay / Süre Bekleme Ekranı",
       "currentSubMode": "Canlı Izgara Görünümü",
@@ -761,6 +761,26 @@
       },
       "recentActions": [
         {
+          "time": 1796500606157,
+          "text": "Uygulamaya giriş yaptı (212.174.189.136:50906)"
+        },
+        {
+          "time": 1796500606154,
+          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
+        },
+        {
+          "time": 1796416903622,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1796416630393,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1796416628868,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
           "time": 1796416625145,
           "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
         },
@@ -839,26 +859,6 @@
         {
           "time": 1796287597792,
           "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796287594815,
-          "text": "Sekme değiştirdi: ⏳ Onay / Süre Bekleme Ekranı"
-        },
-        {
-          "time": 1796287594254,
-          "text": "Uygulamaya giriş yaptı (212.174.189.136:58662)"
-        },
-        {
-          "time": 1796287546660,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796286187649,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796285903776,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
         }
       ],
       "securityFlags": [],
@@ -1235,8 +1235,37 @@
       "geoIpResolved": "212.174.189.136"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "tkt_1795163355933_whi",
+      "userId": "usr_1795082508765_tdir",
+      "username": "ismet",
+      "ipPort": "",
+      "category": "Talep / Özellik İsteği",
+      "subject": "hesap",
+      "status": "replied",
+      "createdAt": 1795163355933,
+      "updatedAt": 1795165051301,
+      "messages": [
+        {
+          "sender": "user",
+          "author": "ismet",
+          "text": "reis proya çek heasbı",
+          "time": 1795163355933
+        }
+      ],
+      "restoredFromClient": true
+    }
+  ],
   "trafficLogs": [
+    {
+      "id": "log_1796500606159_t0in",
+      "time": 1796500606159,
+      "type": "login",
+      "username": "ismet",
+      "ipPort": "212.174.189.136:50906",
+      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
+    },
     {
       "id": "log_1796416623858_1dsm",
       "time": 1796416623859,
