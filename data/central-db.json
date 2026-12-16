@@ -663,15 +663,15 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1796500606157,
+      "lastSeenAt": 1797433855178,
       "lastIp": "212.174.189.136",
-      "lastPort": 50906,
+      "lastPort": 42654,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26300 (x64)",
-      "trafficRequests": 16595,
-      "trafficBytes": 44310283,
-      "currentView": "login_wait",
-      "currentViewLabel": "⏳ Onay / Süre Bekleme Ekranı",
+      "trafficRequests": 16597,
+      "trafficBytes": 44315715,
+      "currentView": "news",
+      "currentViewLabel": "Haberler",
       "currentSubMode": "Canlı Izgara Görünümü",
       "keywords": {
         "starred": [
@@ -760,6 +760,10 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1797433854620,
+          "text": "Sekme değiştirdi: Haberler"
+        },
         {
           "time": 1796500606157,
           "text": "Uygulamaya giriş yaptı (212.174.189.136:50906)"
@@ -855,10 +859,6 @@
         {
           "time": 1796287764373,
           "text": "Sekme değiştirdi: J HABER"
-        },
-        {
-          "time": 1796287597792,
-          "text": "Sekme değiştirdi: Haberler"
         }
       ],
       "securityFlags": [],
@@ -871,22 +871,22 @@
       "geoRegion": "Ankara",
       "geoCountry": "Türkiye",
       "geoIsp": "Turk Telekomunikasyon Anonim Sirketi",
-      "geoLat": 39.9207,
-      "geoLon": 32.854,
+      "geoLat": 39.9061,
+      "geoLon": 32.8233,
       "geoIpResolved": "212.174.189.136",
       "isLocked": false,
       "lockMessage": "Hesabınız yönetici tarafından geçici olarak kilitlenmiştir. Lütfen yöneticiyle iletişime geçiniz.",
       "isOnline": true,
-      "appBuildTime": 1796415045539,
-      "appVersion": "4.9.40",
-      "geoDistrict": "Ankara",
-      "geoSubCity": "Ankara",
+      "appBuildTime": 1796748551680,
+      "appVersion": "4.9.41",
+      "geoDistrict": "Çankaya",
+      "geoSubCity": "Çankaya",
       "geoCountryCode": "TR",
-      "geoZip": "06420",
+      "geoZip": "06520",
       "geoMobile": false,
       "geoProxy": false,
       "geoSource": "ip-api",
-      "geoResolvedAt": 1796416623862
+      "geoResolvedAt": 1797433854643
     },
     {
       "id": "guest",
@@ -1258,102 +1258,6 @@
     }
   ],
   "trafficLogs": [
-    {
-      "id": "log_1796500606159_t0in",
-      "time": 1796500606159,
-      "type": "login",
-      "username": "ismet",
-      "ipPort": "212.174.189.136:50906",
-      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
-    },
-    {
-      "id": "log_1796416623858_1dsm",
-      "time": 1796416623859,
-      "type": "login",
-      "username": "ismet",
-      "ipPort": "212.174.189.136:58724",
-      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
-    },
-    {
-      "id": "log_1796303881367_bv3z",
-      "time": 1796303881367,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:55072",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796303857525_p2f3",
-      "time": 1796303857530,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:54080",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796300724600_f60m",
-      "time": 1796300724600,
-      "type": "login",
-      "username": "dilara",
-      "ipPort": "45.142.26.233:39832",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796300699759_yk1z",
-      "time": 1796300699759,
-      "type": "login",
-      "username": "dilara",
-      "ipPort": "45.142.26.233:34506",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796300687785_jv4y",
-      "time": 1796300687785,
-      "type": "login",
-      "username": "dilara",
-      "ipPort": "45.142.26.233:42878",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796300623723_a50e",
-      "time": 1796300623723,
-      "type": "login",
-      "username": "dilara",
-      "ipPort": "45.142.26.233:57366",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796300618747_394h",
-      "time": 1796300618747,
-      "type": "login",
-      "username": "dilara",
-      "ipPort": "45.142.26.233:57312",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796300559967_9phx",
-      "time": 1796300559967,
-      "type": "login",
-      "username": "irem",
-      "ipPort": "212.174.189.136:35402",
-      "detail": "Giriş yapıldı (Durum: active, Paket: 1 Ay (30 Gün))"
-    },
-    {
-      "id": "log_1796287594255_4oiu",
-      "time": 1796287594255,
-      "type": "login",
-      "username": "ismet",
-      "ipPort": "212.174.189.136:58662",
-      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
-    },
-    {
-      "id": "log_1796123205385_ftqg",
-      "time": 1796123205385,
-      "type": "login",
-      "username": "ismet",
-      "ipPort": "194.110.115.23:53468",
-      "detail": "Giriş yapıldı (Durum: active, Paket: Sınırsız (Ömür Boyu))"
-    },
     {
       "id": "log_1795157521881_lfld",
       "time": 1795157521881,
