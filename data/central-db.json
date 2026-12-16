@@ -404,6 +404,62 @@
   },
   "users": [
     {
+      "id": "x",
+      "username": "x",
+      "password": "123456",
+      "fullName": "",
+      "contact": "",
+      "verified": true,
+      "status": "active",
+      "durationKey": "1m",
+      "planLabel": "1 Ay (30 Gün)",
+      "vipPlan": "Standart",
+      "paidFeatures": [
+        "starkw",
+        "intel",
+        "x",
+        "agenda",
+        "search",
+        "trends",
+        "export"
+      ],
+      "registeredAt": 1797440813491,
+      "approvedAt": 1797440813491,
+      "expiresAt": 1800032813491,
+      "lastSeenAt": 1797440813743,
+      "lastIp": "212.174.189.136",
+      "lastPort": 33702,
+      "hostname": "prodesk",
+      "osInfo": "win32 10.0.26300 (x64)",
+      "trafficRequests": 3,
+      "trafficBytes": 639,
+      "currentView": "news",
+      "currentViewLabel": "📰 Haberler",
+      "currentSubMode": "",
+      "keywords": {
+        "starred": [],
+        "general": [],
+        "xSingle": [],
+        "columns": [],
+        "combos": [],
+        "searchQuery": ""
+      },
+      "recentActions": [
+        {
+          "time": 1797440813491,
+          "text": "Aktif oturum bulut tarafından otomatik korundu (212.174.189.136:33690)"
+        }
+      ],
+      "securityFlags": [],
+      "deviceLock": {
+        "enabled": false,
+        "lockedHostname": "prodesk"
+      },
+      "forceLogoutAt": 0,
+      "appBuildTime": 1796748551680,
+      "appVersion": "4.9.41"
+    },
+    {
       "id": "usr_1795157511810_mfyq",
       "username": "irem",
       "password": "123456",
@@ -663,16 +719,16 @@
       "approvedAt": 1795082522906,
       "expiresAt": "unlimited",
       "registeredAt": 1795082508765,
-      "lastSeenAt": 1797433855178,
+      "lastSeenAt": 1797440815258,
       "lastIp": "212.174.189.136",
-      "lastPort": 42654,
+      "lastPort": 33726,
       "hostname": "prodesk",
       "osInfo": "win32 10.0.26300 (x64)",
-      "trafficRequests": 16597,
-      "trafficBytes": 44315715,
-      "currentView": "news",
-      "currentViewLabel": "Haberler",
-      "currentSubMode": "Canlı Izgara Görünümü",
+      "trafficRequests": 17717,
+      "trafficBytes": 47364055,
+      "currentView": "x",
+      "currentViewLabel": "X Takibi & Anahtar Kelimeler",
+      "currentSubMode": "X TweetDeck Sütunları",
       "keywords": {
         "starred": [
           "ankara",
@@ -721,12 +777,12 @@
           "Kelime: OPERASYON: OPERASYON",
           "Kelime: YÜRÜYÜŞ: YÜRÜYÜŞ",
           "Kelime: CUMHURBAŞKANI: CUMHURBAŞKANI",
-          "SUÇ ÖRGÜTÜ: YENİ NESİL SUÇ ÖRGÜTÜ",
           "BAHİS: YASA DIŞI BAHİS",
-          "Kelime: ANKARA SON DAKİKA: ANKARA SON DAKİKA",
+          "X: suç örgütü: suç örgütü",
           "Kelime: C31K: C31K",
           "Kelime: OKUL SALDIRI: OKUL SALDIRI",
           "Kelime: ANKARA EYLEM: ANKARA EYLEM",
+          "X: ankara son dakika: ankara son dakika",
           "Kelime: ANKARA GÜNDEM: ANKARA GÜNDEM",
           "X: ankara il başkanlıkları: ankara il başkanlıkları",
           "Kelime: AK PARTİ: AK PARTİ",
@@ -760,6 +816,58 @@
         "searchQuery": ""
       },
       "recentActions": [
+        {
+          "time": 1797440192288,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1797440184747,
+          "text": "Sekme değiştirdi: Son 1 Ayın X Trend & Gündem Arşivi"
+        },
+        {
+          "time": 1797440182177,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1797440181483,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1797440180522,
+          "text": "Sekme değiştirdi: Son 1 Ayın X Trend & Gündem Arşivi"
+        },
+        {
+          "time": 1797437554307,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1797436857180,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1797436843366,
+          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
+        },
+        {
+          "time": 1797436805542,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1797435623130,
+          "text": "Sekme değiştirdi: J HABER"
+        },
+        {
+          "time": 1797435615174,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
+        {
+          "time": 1797435550889,
+          "text": "Sekme değiştirdi: Haberler"
+        },
+        {
+          "time": 1797435190315,
+          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
+        },
         {
           "time": 1797433854620,
           "text": "Sekme değiştirdi: Haberler"
@@ -806,58 +914,6 @@
         },
         {
           "time": 1796367396720,
-          "text": "Sekme değiştirdi: J HABER"
-        },
-        {
-          "time": 1796305712021,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796305711414,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796294884330,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796293152779,
-          "text": "Sekme değiştirdi: 📑 Haber Takip Excel'i — Paylaştığınız Haberleri İşleyin"
-        },
-        {
-          "time": 1796293151545,
-          "text": "Sekme değiştirdi: Görsel & Birleşik Arama"
-        },
-        {
-          "time": 1796291289134,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796288254403,
-          "text": "Sekme değiştirdi: J HABER"
-        },
-        {
-          "time": 1796288238989,
-          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
-        },
-        {
-          "time": 1796288233213,
-          "text": "Sekme değiştirdi: Haberler"
-        },
-        {
-          "time": 1796288221139,
-          "text": "Sekme değiştirdi: 🌟 Yıldızlı Anahtar Kelimeler (Haber Siteleri + X Birleşik Takip)"
-        },
-        {
-          "time": 1796288215574,
-          "text": "Sekme değiştirdi: J HABER"
-        },
-        {
-          "time": 1796287841593,
-          "text": "Sekme değiştirdi: X Takibi & Anahtar Kelimeler"
-        },
-        {
-          "time": 1796287764373,
           "text": "Sekme değiştirdi: J HABER"
         }
       ],
